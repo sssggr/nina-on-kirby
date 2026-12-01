@@ -22,7 +22,7 @@ Date: 2026-11-05
 
 ----
 
-Headerimage: - file://79lt3rcejilm6jc3
+Headerimage: 
 
 ----
 
@@ -54,7 +54,7 @@ Ogdescription:
 
 ----
 
-Ogimage: 
+Ogimage: - file://kzumhpurouw9hnc9
 
 ----
 
